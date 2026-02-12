@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="SW">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1"/>
+        <title>Milele Hardwares</title>
+        <style>
+            body{
+                font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+        margin: 0;
+    padding: 0;
+color: #333;}
+header{
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+header h1{
+    margin: 0;
+    font-size: 2.5rem;
+}
+nav a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+section {
+    margin-bottom: 30px;
+
+}
+h2 {
+    color: #007bff;
+    margin-bottom: 10px;
+
+}
+.social-links a {
+    display: inline-block;
+    margin-right: 20px;
+    color: #007bff;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+.social-links a:hover {
+    text-decoration: underline;
+
+}
+/*Maoni Section*/
+#comments {
+    border-top: 2px solid #007bff;
+    padding-top: 15px;
+}
+#comments ul{
+    list-style: none;
+    padding: 0;
+}
+#comments li{
+    background: #e9f0ff;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+/*Form*/
+form {
+    display: flex;
+    flex-direction: column;
+}
+form label {
+    margin: 8px 0 4px;
+    font-weight: 600px;
+}
+form input, form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+form button {
+    margin-top: 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover {
+background-color: #0056b3; 
+
+}
+/*WhatsApp and Normal message buttons*/
+.contact-buttons a {
+    margin-top: 10px;}
+    .contact-buttons a {
+        display: inline-block;
+        margin-right: 10px;
+        padding: 10px 20px;
+        background-color: #25d366;/*WhatsApp green*/
+        color: white;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .contact-buttons a.normal-msg {
+        background-color: #007bff;
+    }
+    .contact-buttons a:hover {
+        opacity: 0.9;
+
+    }
+    /*Respective*/
+    @media (max-width: 600px){
+        {
+            margin: 10px;
+            padding: 15px;
+        }
+        nav a {
+            margin: 0 8px;
+            font-size: 1rem;
+        }
+    }
+ </style>
+    </head>
+    <body>
+        <header>
+            <h1><marquee>MILELE HARDWARES</marquee></h1>
+            <nav>
+                <a href="#about">Kuhusu</a>
+                <a href="#social">Mitandao</a>
+                <a href="contact">Wasiliana nasi</a>
+            </nav>
+        </header>
+
+        <main>
+<section id="about">
+    <h2>Kuhusu Milele Hardwares</h2>
+    <p>Milele Hardwares ni kampuni yako ya kuaminika kwa vifaa 
+        bora vya ujenzi. Tunajivunia kutoa huduma bora,bidhaa za kudumu na bei nzuri.
+         Tunahakikisha kila mteja anaridhika na huduma zetu.</p>
+</section>
+
+<section id="social">
+    <h2>Mitandao ya Kijamii</h2>
+    <div class="social-link">
+        <a href="https://www.tiktok.com/@milelehardware"
+        target="_blank" rel="noopener
+        noreferrer">TikTok</a>
+        <a href="https://wwww.instagram.com/milelehardware"
+        target="_blank" rel="noopener
+        noreferrer">Instagram</a>
+    </div>
+
+
+<section id="contact">
+    <h2><marquee>Unaweza kuwasiliana nasi kupitia WhatsApp</marquee></h2>
+    <p>Tuma ujumbe Kupitia WhatsApp</p>
+    <div class="contact-buttons">
+        <a href="https://wa.me/255715463161?text=
+        Habari%20Milele%20Hardwares"
+        target="_blank" rel="noopener
+        noreferrer">Tuma ujumbe WhatsApp</a>
+    </div>
+        </main>
+
+        <script>
+            //Hii script itasaidia kuonyesha maoni
+           // kwenye sehemu ya maoni bila ku-refresh page.bila
+ const commentForm =
+ document.getElementByld('comment-form');
+ const commentsList =
+  document.getElementByld('comments-list');
+ commentForm.addEventListener('submit',
+function(event){
+ event.preventDefault();
+const name =
+ commentForm.name.value.trim();
+const comment =
+commentForm.comment.value.trim();
+
+if(name && comment) {
+    const li =
+    document.createElement('li');
+    li.innerHTML = '<strong>${name}</strong><br>${comment}';
+    commentsList.appendChild(li);
+
+    commentForm.reset();
+}
+                }
+            );
+
+            const contactForm = 
+            document.getElementById('contact-form');
+            contactForm.addEventListener('submit',
+                function(e) {
+                    e.preventDefault();
+                    alert('Asante Kwa ujumbe wako! Tutakujibu hivi karibuni.');
+                    contactForm.reset();
+                });
+        </script>
+    </body>
+</html>
